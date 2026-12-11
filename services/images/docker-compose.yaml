@@ -1,6 +1,6 @@
 services:
   chibisafe:
-    image: chibisafe/chibisafe:v6.5.5
+    image: chibisafe/chibisafe:v7.0.3
     environment:
       - BASE_API_URL=http://chibisafe_server:8000
     restart: unless-stopped
